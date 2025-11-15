@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stop Bullying - Aman Bersama</title>
+
+    <style>
+        /* ------------------------------
+           GLOBAL STYLE
+        ------------------------------ */
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        header, section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        h1, h2, h3 {
+            color: #3b3b98;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            background: #706fd3;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+        .btn:hover {
+            background: #474787;
+        }
+
+        /* ------------------------------
+           HERO SECTION
+        ------------------------------ */
+        .hero {
+            background: #706fd3;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        .hero h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        /* ------------------------------
+           FORM LAPORAN
+        ------------------------------ */
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            margin-bottom: 16px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+        textarea {
+            resize: vertical;
+            height: 120px;
+        }
+
+        /* ------------------------------
+           TESTIMONIAL BOX
+        ------------------------------ */
+        .testimonial {
+            background: #e9eefc;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 18px;
+        }
+
+        /* ------------------------------
+           FAQ – ACCORDION
+        ------------------------------ */
+        .faq-item {
+            background: white;
+            margin-bottom: 10px;
+            padding: 15px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        .faq-answer {
+            display: none;
+            margin-top: 10px;
+        }
+
+        /* ------------------------------
+           RESPONSIVE DESIGN
+        ------------------------------ */
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 1.7rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <div class="hero" role="banner">
+        <h1>STOP BULLYING</h1>
+        <p>Bersama kita wujudkan lingkungan sekolah yang aman, nyaman, dan penuh empati.</p>
+        <a href="#formLapor" class="btn">Laporkan Bullying</a>
+    </div>
+
+    <!-- PENJELASAN -->
+    <section id="about">
+        <h2>Apa itu Bullying?</h2>
+        <p>
+            Bullying adalah tindakan menyakiti orang lain baik secara fisik, verbal, maupun melalui media digital.
+            Dampaknya sangat besar bagi kesehatan mental dan rasa percaya diri korban.  
+            Mari hentikan bullying mulai dari diri kita sendiri.
+        </p>
+    </section>
+
+    <!-- FORM LAPORAN -->
+    <section id="formLapor">
+        <h2>Form Laporan Anonim</h2>
+        <p>Isi laporan berikut. Identitas Anda **tidak direkam**.</p>
+
+        <div aria-live="polite" id="notifikasi" style="color: green; font-weight: bold;"></div>
+
+        <form id="laporanForm" aria-label="Form Laporan Bullying">
+            <label>Jenis Bullying:</label>
+            <select id="jenis" required aria-required="true">
+                <option value="">-- Pilih --</option>
+                <option>Fisik</option>
+                <option>Verbal</option>
+                <option>Sosial</option>
+                <option>Siber / Online</option>
+            </select>
+
+            <label>Lokasi Kejadian:</label>
+            <input type="text" id="lokasi" required aria-required="true">
+
+            <label>Deskripsi Singkat:</label>
+            <textarea id="deskripsi" required aria-required="true"></textarea>
+
+            <button type="submit" class="btn">Kirim Laporan</button>
+        </form>
+    </section>
+
+    <!-- RESOURCES -->
+    <section id="resources">
+        <h2>Resources & Bantuan</h2>
+        <ul>
+            <li>Konselor Sekolah SMAN 3 Lamongan</li>
+            <li>Teman Sebaya Anti-Bullying</li>
+            <li>Hotline Konseling Remaja: 1500-777</li>
+            <li>Artikel: Cara Menolong Korban Bullying</li>
+        </ul>
+    </section>
+
+    <!-- TESTIMONIAL -->
+    <section id="testimoni">
+        <h2>Testimonial</h2>
+
+        <div class="testimonial">
+            <p><strong>"Saya pernah mengalami bullying, tapi akhirnya berani melapor. Sekarang saya jauh lebih tenang." — Siswa A</strong></p>
+        </div>
+
+        <div class="testimonial">
+            <p><strong>"Guru dan teman-teman menjadi lebih suportif setelah program anti-bullying dimulai." — Siswa B</strong></p>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <h2>FAQ</h2>
+
+        <div class="faq-item" tabindex="0">
+            <strong>Apa laporan saya benar-benar anonim?</strong>
+            <p class="faq-answer">Ya. Tidak ada nama, email, atau data pribadi yang disimpan.</p>
+        </div>
+
+        <div class="faq-item" tabindex="0">
+            <strong>Apa yang harus dilakukan setelah melihat bullying?</strong>
+            <p class="faq-answer">Laporkan kejadian pada guru, konselor, atau gunakan form ini.</p>
+        </div>
+
+        <div class="faq-item" tabindex="0">
+            <strong>Siapa yang membaca laporan saya?</strong>
+            <p class="faq-answer">Tim konselor atau guru BK sekolah.</p>
+        </div>
+    </section>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        /* ----------------------------------------
+           Simpan laporan ke localStorage + validasi
+        ----------------------------------------- */
+        document.getElementById('laporanForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            let jenis = document.getElementById('jenis').value.trim();
+            let lokasi = document.getElementById('lokasi').value.trim();
+            let deskripsi = document.getElementById('deskripsi').value.trim();
+
+            if (!jenis || !lokasi || !deskripsi) {
+                alert("Semua bidang wajib diisi!");
+                return;
+            }
+
+            let laporanBaru = {
+                jenis,
+                lokasi,
+                deskripsi,
+                tanggal: new Date().toLocaleString()
+            };
+
+            let semuaLaporan = JSON.parse(localStorage.getItem("laporanBullying")) || [];
+            semuaLaporan.push(laporanBaru);
+
+            localStorage.setItem("laporanBullying", JSON.stringify(semuaLaporan));
+
+            document.getElementById('laporanForm').reset();
+            document.getElementById('notifikasi').textContent = "Laporan berhasil dikirim!";
+        });
+
+        /* ----------------------------------------
+           FAQ Accordion (buka/tutup)
+        ----------------------------------------- */
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            item.addEventListener("click", () => {
+                let answer = item.querySelector('.faq-answer');
+                answer.style.display = answer.style.display === "block" ? "none" : "block";
+            });
+
+            // Keyboard accessible
+            item.addEventListener("keypress", (e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                    let answer = item.querySelector('.faq-answer');
+                    answer.style.display = answer.style.display === "block" ? "none" : "block";
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
